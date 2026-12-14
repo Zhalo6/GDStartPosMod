@@ -1,0 +1,31 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"id": "ryan.startpos-segments",
+	"name": "StartPos Segments",
+	"version": "v1.0.0",
+	"developer": "Ryan",
+	"description": "Lists the % range between every start pos in a level, viewable from the pause menu.",
+	"tags": ["interface", "utility"],
+	"settings": {
+		"decimals": {
+			"type": "int",
+			"name": "Decimal places",
+			"description": "How many decimal places to show on percentages.",
+			"default": 2,
+			"min": 0,
+			"max": 4
+		},
+		"hide-empty": {
+			"type": "bool",
+			"name": "Hide empty segments",
+			"description": "Skip segments with zero length (for example when a start pos sits at exactly 0%).",
+			"default": true
+		}
+	}
+}
